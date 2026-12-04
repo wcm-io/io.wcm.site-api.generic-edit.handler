@@ -2,6 +2,7 @@
 ======
 [![Build](https://github.com/wcm-io/io.wcm.site-api.generic-edit.handler/actions/workflows/maven-build.yml/badge.svg?branch=develop)](https://github.com/wcm-io/io.wcm.site-api.generic-edit.handler/actions?query=workflow%3ABuild+branch%3Adevelop)
 [![Maven Central](https://img.shields.io/maven-central/v/io.wcm/io.wcm.site-api.generic-edit.handler)](https://repo1.maven.org/maven2/io/wcm/io.wcm.site-api.generic-edit.handler/)
+[![Maven Downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fdevops.wcm.io%2Fmaven-download-data%2Fartifact-download-data.json&query=%24%5B'io.wcm%3Aio.wcm.site-api.generic-edit.handler'%5D.downloads&label=downloads)](https://repo1.maven.org/maven2/io/wcm/io.wcm.site-api.generic-edit.handler/)
 [![Coverage](https://sonarcloud.io/api/project_badges/measure?project=wcm-io_io.wcm.site-api.generic-edit.handler&metric=coverage)](https://sonarcloud.io/summary/new_code?id=wcm-io_io.wcm.site-api.generic-edit.handler)
 
 Support wcm.io Handler infrastructure in Site API Generic Edit Mode.
